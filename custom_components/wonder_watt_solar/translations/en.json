@@ -1,0 +1,27 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Wonder Watt Solar Forecast",
+        "description": "Paste your Home Assistant feed address. You'll find it on your Solar Forecast page at app.wonderwatt.com/n/sun, under Home Assistant. Don't have one yet? Sign up free at wonderwatt.com/solar-forecast.",
+        "data": { "feed_url": "Feed address" },
+        "data_description": { "feed_url": "It looks like {example} followed by a long code." }
+      },
+      "reconfigure": {
+        "title": "New feed address",
+        "description": "Made a new address on your Solar Forecast page? Paste it here. Your sensors keep their names and history.",
+        "data": { "feed_url": "Feed address" }
+      }
+    },
+    "error": {
+      "invalid_address": "That doesn't look like a feed address. Copy it from your Solar Forecast page.",
+      "not_found": "We couldn't find that feed. It may have been replaced with a new address, or the forecast was stopped.",
+      "too_many": "This feed has been asked for too often today. Please try again tomorrow.",
+      "cannot_connect": "We couldn't reach Wonder Watt just now. Please try again in a few minutes."
+    },
+    "abort": {
+      "already_configured": "This forecast is already set up.",
+      "reconfigure_successful": "Done: the forecast now uses the new address."
+    }
+  }
+}
